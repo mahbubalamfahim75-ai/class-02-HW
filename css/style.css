@@ -1,0 +1,59 @@
+/* All Common Css start  */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+}
+.container{
+    width: 1320px;
+    margin: 0 auto;
+    
+}
+
+/* All Common Css end  */
+
+/* Menu End  */
+
+.headerPart{
+    padding: 40px 0;
+    background-color: darkmagenta;
+}
+
+.menu ul{
+    display: flex;
+    justify-content: center;
+    column-gap: 30px;
+
+}
+.menu ul li a{
+    color: #fff;
+    font-size: 36px;
+    text-transform: uppercase;
+    transition: 0.4s;
+    font-family: "Shadows Into Light", cursive;
+    font-weight: 400;
+}
+.menu ul li a:hover{
+    color: chocolate;
+}
+
+/* Menu End  */
+
+/* Pic add stat */
+
+.picdilamakta{
+    height: 1000px;
+    width: 100%;
+    background-image: url(../images/ChatGPT\ Image\ Jun\ 21\,\ 2026\,\ 02_07_47\ AM.png);
+    background-repeat: no-repeat;
+}
+
+/* pic add end  */
+
